@@ -1,0 +1,14 @@
+{
+  "name": "site-pessoal-enzo",
+  "version": "1.0.0",
+  "description": "Portfólio acadêmico de Enzo Fuso Paschoalim, estudante do Técnico Integrado em Informática no IFMS.",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Enzo Fuso Paschoalim",
+  "license": "ISC",
+  "type": "commonjs"
+}
